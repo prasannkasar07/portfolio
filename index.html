@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prasann Kasar | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .text-gradient {
+      background: linear-gradient(90deg, #60A5FA, #A78BFA);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .glass-overlay {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+  </style>
+</head>
+<body class="bg-[#050B1A] text-white">
+
+  <!-- HEADER -->
+  <header class="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <img src="./images/profile.jpeg" alt="Profile" class="w-full h-96 object-cover rounded-3xl shadow-xl">
+    </div>
+
+    <div>
+      <h1 class="text-5xl font-bold mb-4">Prasann Kasar</h1>
+      <p class="text-2xl font-semibold text-gradient mb-4">Aspiring AI Engineer</p>
+      <p class="text-gray-400 text-lg">
+        Passionate about AI, Web Development, and building impactful tech solutions.
+      </p>
+    </div>
+  </header>
+
+  <!-- EDUCATION -->
+  <section class="max-w-6xl mx-auto px-6 py-10">
+    <h2 class="text-3xl font-bold mb-6">Education</h2>
+    <div class="glass-overlay p-6 rounded-2xl">
+      <h3 class="text-2xl font-bold">B.Tech in Computer Engineering</h3>
+      <p class="text-gray-400">MIT Academy of Engineering, Alandi</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="max-w-6xl mx-auto px-6 py-10">
+    <h2 class="text-3xl font-bold mb-6">Skills</h2>
+    <div class="space-y-4">
+      <div>
+        <p>C - 60%</p>
+        <div class="w-full bg-gray-700 rounded-full h-3">
+          <div class="bg-blue-500 h-3 rounded-full w-[60%]"></div>
+        </div>
+      </div>
+      <div>
+        <p>C++ - 70%</p>
+        <div class="w-full bg-gray-700 rounded-full h-3">
+          <div class="bg-blue-500 h-3 rounded-full w-[70%]"></div>
+        </div>
+      </div>
+      <div>
+        <p>Python - 50%</p>
+        <div class="w-full bg-gray-700 rounded-full h-3">
+          <div class="bg-blue-500 h-3 rounded-full w-[50%]"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="max-w-6xl mx-auto px-6 py-10">
+    <h2 class="text-3xl font-bold mb-8">Certificates</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <img src="./images/cert1.jpeg" alt="Certificate 1" class="rounded-xl h-48 w-full object-cover">
+      <img src="./images/cert2.jpeg" alt="Certificate 2" class="rounded-xl h-48 w-full object-cover">
+      <img src="./images/cert3.jpeg" alt="Certificate 3" class="rounded-xl h-48 w-full object-cover">
+      <img src="./images/cert4.jpeg" alt="Certificate 4" class="rounded-xl h-48 w-full object-cover">
+    </div>
+  </section>
+
+  <!-- PROJECT -->
+  <section class="max-w-6xl mx-auto px-6 py-10">
+    <h2 class="text-3xl font-bold mb-8">Project</h2>
+    <div class="glass-overlay p-6 rounded-2xl">
+      <img src="./images/project.jpeg" alt="Project" class="w-full h-80 object-cover rounded-xl mb-4">
+      <h3 class="text-2xl font-bold">Automatic Solar Tracker</h3>
+      <p class="text-gray-400">A project focused on solar energy optimization.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <footer class="max-w-6xl mx-auto px-6 py-16 text-center">
+    <h2 class="text-3xl font-bold mb-4">Contact</h2>
+    <p>Email: prasann@email.com</p>
+    <p>Phone: +91 XXXXX XXXXX</p>
+  </footer>
+
+</body>
+</html>
